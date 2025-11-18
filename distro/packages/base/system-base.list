@@ -1,0 +1,78 @@
+# ZounuxOS Base System Packages
+# Essential packages for system operation
+
+# Core System
+systemd
+systemd-sysv
+udev
+dbus
+
+# Boot and Initialization
+grub-efi-amd64
+grub-pc-bin
+os-prober
+efibootmgr
+
+# Kernel and Modules
+linux-firmware
+linux-headers
+dkms
+
+# File Systems
+e2fsprogs
+btrfs-progs
+xfsprogs
+ntfs-3g
+exfat-fuse
+exfatprogs
+dosfstools
+
+# Networking Core
+network-manager
+network-manager-gnome
+wpasupplicant
+wireless-tools
+iw
+bluez
+bluez-tools
+
+# System Tools
+sudo
+bash-completion
+nano
+vim
+less
+wget
+curl
+rsync
+tar
+gzip
+bzip2
+xz-utils
+unzip
+zip
+git
+
+# Hardware Support
+pciutils
+usbutils
+hwdata
+dmidecode
+
+# Security
+ca-certificates
+gnupg
+ssh
+openssh-client
+openssh-server
+
+# Package Management
+apt
+apt-utils
+software-properties-common
+dpkg
+
+# System Monitoring
+htop
+neofetch
+lsof

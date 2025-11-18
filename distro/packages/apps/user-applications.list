@@ -1,0 +1,62 @@
+# ZounuxOS User Applications
+# Pre-installed applications for everyday use
+
+# Web Browser
+firefox
+chromium-browser
+
+# Office Suite
+libreoffice
+libreoffice-gtk3
+libreoffice-style-breeze
+
+# Media Players
+vlc
+rhythmbox
+
+# Image Editors
+gimp
+inkscape
+
+# PDF Reader (already included in desktop)
+# evince
+
+# Archive Manager
+file-roller
+
+# Email Client
+thunderbird
+
+# Communication
+telegram-desktop
+
+# System Utilities
+gparted
+timeshift
+gnome-disk-utility
+gnome-system-tools
+
+# Development (optional, light tools)
+code
+git
+python3
+python3-pip
+
+# Cloud Storage
+rclone
+rclone-browser
+
+# Printing
+cups
+system-config-printer
+
+# Scanning
+simple-scan
+sane-utils
+
+# Backup
+deja-dup
+
+# Password Management
+gnome-keyring
+seahorse

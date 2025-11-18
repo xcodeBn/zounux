@@ -1,0 +1,243 @@
+/* ZounuxOS Custom GTK Theme */
+/* Modern, clean design with purple accent colors */
+
+/* Color Palette */
+@define-color zounux_primary #667eea;
+@define-color zounux_secondary #764ba2;
+@define-color zounux_accent #a855f7;
+@define-color zounux_bg #1e1e2e;
+@define-color zounux_fg #cdd6f4;
+@define-color zounux_surface #313244;
+@define-color zounux_border #45475a;
+
+/* Window Decorations */
+.titlebar {
+    background: linear-gradient(to right, @zounux_primary, @zounux_secondary);
+    color: white;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.titlebar button {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 8px;
+}
+
+.titlebar button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+}
+
+/* Application View */
+.view {
+    background-color: @zounux_bg;
+    color: @zounux_fg;
+}
+
+/* Buttons */
+button {
+    background: @zounux_surface;
+    border: 1px solid @zounux_border;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: @zounux_fg;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: lighten(@zounux_surface, 10%);
+    border-color: @zounux_primary;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+button:active {
+    background: darken(@zounux_surface, 5%);
+}
+
+button.suggested-action {
+    background: linear-gradient(to right, @zounux_primary, @zounux_accent);
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+
+button.suggested-action:hover {
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* Entries */
+entry {
+    background: @zounux_surface;
+    border: 2px solid @zounux_border;
+    border-radius: 8px;
+    padding: 10px;
+    color: @zounux_fg;
+}
+
+entry:focus {
+    border-color: @zounux_primary;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* Sidebar */
+.sidebar {
+    background: @zounux_surface;
+    border-right: 1px solid @zounux_border;
+}
+
+.sidebar row {
+    padding: 10px;
+    border-radius: 6px;
+    margin: 4px;
+}
+
+.sidebar row:hover {
+    background: lighten(@zounux_surface, 5%);
+}
+
+.sidebar row:selected {
+    background: @zounux_primary;
+    color: white;
+}
+
+/* Popover */
+popover {
+    background: @zounux_surface;
+    border: 1px solid @zounux_border;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Menu */
+menu {
+    background: @zounux_surface;
+    border: 1px solid @zounux_border;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+menuitem {
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+
+menuitem:hover {
+    background: @zounux_primary;
+    color: white;
+}
+
+/* Notebook (Tabs) */
+notebook {
+    background: @zounux_bg;
+}
+
+notebook header {
+    background: @zounux_surface;
+    border-bottom: 1px solid @zounux_border;
+}
+
+notebook tab {
+    padding: 10px 20px;
+    border-radius: 8px 8px 0 0;
+}
+
+notebook tab:checked {
+    background: @zounux_bg;
+    border-bottom: 2px solid @zounux_primary;
+}
+
+/* Scrollbar */
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background: @zounux_border;
+    border-radius: 8px;
+    min-width: 8px;
+    min-height: 8px;
+}
+
+scrollbar slider:hover {
+    background: lighten(@zounux_border, 20%);
+}
+
+/* Progress Bar */
+progressbar {
+    background: @zounux_surface;
+    border-radius: 8px;
+}
+
+progressbar progress {
+    background: linear-gradient(to right, @zounux_primary, @zounux_accent);
+    border-radius: 8px;
+}
+
+/* Switch */
+switch {
+    border-radius: 16px;
+    background: @zounux_border;
+}
+
+switch:checked {
+    background: @zounux_primary;
+}
+
+switch slider {
+    background: white;
+    border-radius: 50%;
+    margin: 2px;
+}
+
+/* Checkboxes and Radio Buttons */
+check, radio {
+    border: 2px solid @zounux_border;
+    border-radius: 4px;
+    background: @zounux_surface;
+}
+
+check:checked, radio:checked {
+    background: @zounux_primary;
+    border-color: @zounux_primary;
+}
+
+/* List Boxes */
+list {
+    background: @zounux_bg;
+    border-radius: 8px;
+}
+
+list row {
+    padding: 12px;
+    border-bottom: 1px solid @zounux_border;
+}
+
+list row:hover {
+    background: @zounux_surface;
+}
+
+list row:selected {
+    background: @zounux_primary;
+    color: white;
+}
+
+/* Cards */
+.card {
+    background: @zounux_surface;
+    border: 1px solid @zounux_border;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Tooltips */
+tooltip {
+    background: @zounux_surface;
+    border: 1px solid @zounux_border;
+    border-radius: 6px;
+    padding: 6px 12px;
+    color: @zounux_fg;
+}
