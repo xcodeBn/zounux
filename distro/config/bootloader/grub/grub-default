@@ -1,0 +1,71 @@
+# ZounuxOS GRUB Configuration
+# This file configures the GRUB bootloader for optimal user experience
+
+# Boot the default entry
+GRUB_DEFAULT=0
+
+# Timeout before booting (seconds)
+GRUB_TIMEOUT=5
+
+# Show the menu for this many seconds even if a key is pressed
+GRUB_TIMEOUT_STYLE=menu
+
+# Distributor ID
+GRUB_DISTRIBUTOR="ZounuxOS"
+
+# Kernel command line parameters
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash loglevel=3 rd.systemd.show_status=auto rd.udev.log_level=3"
+GRUB_CMDLINE_LINUX=""
+
+# ThinkPad-specific optimizations
+# Uncomment if running on ThinkPad
+#GRUB_CMDLINE_LINUX_DEFAULT="${GRUB_CMDLINE_LINUX_DEFAULT} thinkpad_acpi.fan_control=1"
+
+# Graphical boot
+GRUB_GFXMODE=auto
+GRUB_GFXPAYLOAD_LINUX=keep
+
+# Terminal settings
+GRUB_TERMINAL_INPUT=console
+GRUB_TERMINAL_OUTPUT=gfxterm
+
+# Background image
+GRUB_BACKGROUND="/boot/grub/themes/zounux/background.png"
+
+# Theme
+GRUB_THEME="/boot/grub/themes/zounux/theme.txt"
+
+# Disable generation of recovery mode entries
+GRUB_DISABLE_RECOVERY="false"
+
+# Enable os-prober to detect other operating systems
+GRUB_DISABLE_OS_PROBER=false
+
+# Preload modules for faster boot
+GRUB_PRELOAD_MODULES="part_gpt part_msdos"
+
+# Memory test (memtest86+)
+GRUB_MEMTEST86_ENABLE=true
+
+# Serial console (disabled by default)
+#GRUB_SERIAL_COMMAND="serial --speed=115200 --unit=0 --word=8 --parity=no --stop=1"
+#GRUB_TERMINAL="serial console"
+
+# Distributor-specific settings
+GRUB_DISTRIBUTOR_LOGO="/boot/grub/themes/zounux/logo.png"
+
+# Recordfail timeout
+GRUB_RECORDFAIL_TIMEOUT=2
+
+# Hidden menu
+#GRUB_HIDDEN_TIMEOUT=0
+#GRUB_HIDDEN_TIMEOUT_QUIET=true
+
+# Save the last selected entry
+GRUB_SAVEDEFAULT=false
+
+# Additional GRUB settings for better compatibility
+GRUB_DISABLE_SUBMENU=y
+
+# Better framebuffer resolution detection
+GRUB_GFXMODE=1920x1080,1366x768,1024x768,auto

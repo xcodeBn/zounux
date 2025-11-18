@@ -1,0 +1,97 @@
+# ZounuxOS GRUB Theme
+# Modern, beautiful boot menu
+
+# General settings
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#1e1e2e"
+terminal-font: "Unifont Regular 16"
+
+# Boot menu
++ boot_menu {
+  left = 15%
+  top = 25%
+  width = 70%
+  height = 50%
+
+  item_font = "DejaVu Sans 14"
+  item_color = "#cdd6f4"
+  selected_item_color = "#1e1e2e"
+  selected_item_pixmap_style = "select_*.png"
+
+  item_height = 32
+  item_padding = 8
+  item_spacing = 4
+
+  icon_width = 24
+  icon_height = 24
+
+  scrollbar = true
+  scrollbar_width = 12
+  scrollbar_thumb = "scrollbar_thumb_*.png"
+}
+
+# Progress bar
++ progress_bar {
+  id = "__timeout__"
+  left = 15%
+  top = 80%
+  width = 70%
+  height = 24
+
+  fg_color = "#667eea"
+  bg_color = "#313244"
+  border_color = "#45475a"
+
+  text = "@TIMEOUT_NOTIFICATION_MIDDLE@"
+  text_color = "#cdd6f4"
+  font = "DejaVu Sans 12"
+}
+
+# Title
++ label {
+  left = 0
+  top = 10%
+  width = 100%
+  height = 50
+
+  text = "ZounuxOS"
+  color = "#cdd6f4"
+  font = "DejaVu Sans Bold 32"
+  align = "center"
+}
+
+# Subtitle
++ label {
+  left = 0
+  top = 16%
+  width = 100%
+  height = 30
+
+  text = "A Modern Linux Distribution"
+  color = "#a6adc8"
+  font = "DejaVu Sans 16"
+  align = "center"
+}
+
+# Logo
++ image {
+  left = 50%-64
+  top = 5
+  width = 128
+  height = 128
+  file = "logo.png"
+}
+
+# Help text
++ label {
+  left = 0
+  top = 90%
+  width = 100%
+  height = 20
+
+  text = "Use ↑ and ↓ to select • Press Enter to boot • Press E to edit • Press C for command line"
+  color = "#6c7086"
+  font = "DejaVu Sans 10"
+  align = "center"
+}
