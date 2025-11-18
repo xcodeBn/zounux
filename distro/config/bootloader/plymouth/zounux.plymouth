@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=ZounuxOS
+Description=ZounuxOS Boot Splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/zounux
+ScriptFile=/usr/share/plymouth/themes/zounux/zounux.script

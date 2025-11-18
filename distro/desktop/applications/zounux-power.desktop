@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Power Manager
+GenericName=Power Management
+Comment=Manage power settings and battery (ThinkPad optimized)
+Icon=battery
+Exec=python3 /usr/share/zounux-tools/power-manager/zounux-power.py
+Terminal=false
+Categories=System;Settings;HardwareSettings;
+Keywords=power;battery;energy;thinkpad;laptop;

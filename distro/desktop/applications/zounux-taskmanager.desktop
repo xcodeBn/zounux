@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Task Manager
+GenericName=System Monitor
+Comment=Monitor and manage system processes
+Icon=utilities-system-monitor
+Exec=python3 /usr/share/zounux-tools/task-manager/zounux-taskmanager.py
+Terminal=false
+Categories=System;Monitor;
+Keywords=process;cpu;memory;performance;system;

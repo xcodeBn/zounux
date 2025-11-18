@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Network Manager
+GenericName=Network Configuration
+Comment=Configure network connections and settings
+Icon=network-workgroup
+Exec=python3 /usr/share/zounux-tools/network-manager/zounux-network.py
+Terminal=false
+Categories=System;Network;Settings;
+Keywords=network;wifi;ethernet;vpn;connection;internet;

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=System Cleaner
+GenericName=Disk Cleaner
+Comment=Free up disk space and optimize system
+Icon=edit-clear-all
+Exec=python3 /usr/share/zounux-tools/system-cleaner/zounux-cleaner.py
+Terminal=false
+Categories=System;Utility;
+Keywords=clean;disk;space;cache;optimize;

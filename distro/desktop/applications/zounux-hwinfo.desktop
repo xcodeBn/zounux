@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Hardware Information
+GenericName=System Information
+Comment=View detailed hardware information
+Icon=computer
+Exec=python3 /usr/share/zounux-tools/hardware-info/zounux-hwinfo.py
+Terminal=false
+Categories=System;HardwareSettings;
+Keywords=hardware;system;info;cpu;memory;graphics;

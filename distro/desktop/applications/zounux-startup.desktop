@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Startup Applications
+GenericName=Startup Manager
+Comment=Control which applications start at login
+Icon=preferences-system-time
+Exec=python3 /usr/share/zounux-tools/startup-manager/zounux-startup.py
+Terminal=false
+Categories=System;Settings;
+Keywords=startup;autostart;login;session;

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Package Manager
+GenericName=Software Manager
+Comment=Install and manage software packages
+Icon=system-software-install
+Exec=python3 /usr/share/zounux-tools/package-manager/zounux-packages.py
+Terminal=false
+Categories=System;PackageManager;Settings;
+Keywords=software;package;install;update;apt;

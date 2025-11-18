@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Disk Manager
+GenericName=Disk Utility
+Comment=Manage disks and partitions
+Icon=drive-harddisk
+Exec=python3 /usr/share/zounux-tools/disk-manager/zounux-disks.py
+Terminal=false
+Categories=System;Filesystem;
+Keywords=disk;partition;storage;mount;format;

@@ -1,0 +1,47 @@
+# ZounuxOS Hardware Drivers
+# Additional drivers for better hardware support
+
+# Graphics Drivers
+mesa-utils
+mesa-vulkan-drivers
+libgl1-mesa-dri
+libglx-mesa0
+xserver-xorg-video-intel
+xserver-xorg-video-amdgpu
+xserver-xorg-video-nouveau
+
+# NVIDIA (proprietary - optional)
+# nvidia-driver
+# nvidia-settings
+# nvidia-prime
+
+# Wireless Drivers
+firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+firmware-brcm80211
+
+# Bluetooth
+bluez-firmware
+
+# Printer Drivers
+hplip
+printer-driver-all
+
+# Scanner Drivers
+sane
+libsane-extras
+
+# Webcam
+v4l-utils
+cheese
+
+# CPU Microcode
+intel-microcode
+amd64-microcode
+
+# Laptop Support
+laptop-mode-tools
+tlp
+tlp-rdw
+acpi-support
